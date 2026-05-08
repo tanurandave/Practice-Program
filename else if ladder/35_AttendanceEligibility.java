@@ -13,16 +13,16 @@ class AttendanceEligibility{
         int n = sc.nextInt();
 
         if(n < 25){
-            System.out.println("Low");
+            System.out.println("NOt Eligible");
         }
         else if(n < 50){
-            System.out.println("Medium");
+            System.out.println(" not Eligible");
         }
         else if(n < 75){
-            System.out.println("High");
+            System.out.println(" not Eligible");
         }
         else{
-            System.out.println("Very High");
+            System.out.println("Eligible");
         }
     }
 }

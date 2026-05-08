@@ -9,7 +9,7 @@ class Brightness{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Enter value:");
+        System.out.println("Enter screen brightness level:");
         int n = sc.nextInt();
 
         if(n < 25){

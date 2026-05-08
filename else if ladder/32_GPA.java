@@ -9,16 +9,16 @@ class GPA{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Enter value:");
+        System.out.println("Enter GPA:");
         int n = sc.nextInt();
 
-        if(n < 25){
+        if(n < 3){
             System.out.println("Low");
         }
-        else if(n < 50){
+        else if(n < 5){
             System.out.println("Medium");
         }
-        else if(n < 75){
+        else if(n < 7){
             System.out.println("High");
         }
         else{
